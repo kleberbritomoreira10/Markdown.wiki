@@ -1,13 +1,7 @@
-### Histórico da Revisão
-|Data|Versão|Descrição|Autor(es)|
-|:-----:|:------:|:---------:|:-------:|
-|25/08/2017|1.0|Plano inicial|Isaac|
-|02/09/2017|1.1|Refinamentos|Leonardo|
-|22/11/2017|2.0|Atualização dos riscos|Leonardo|
-
 ## Introdução
 
-O Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos, que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como serão mantidos os riscos, para em sequência, identificá-los e propor ações contra, ou a favor.
+O Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos,que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como serão mantidos os riscos, para em sequência, identificá-los e propor ações contra, ou a favor. Os objetivos do gerenciamento dos riscos do projeto são aumentar a probabilidade e o impacto dos
+eventos positivos e reduzir a probabilidade e o impacto dos eventos negativos no projeto.
 
 ### Processo de Gerenciamento dos Riscos
 
@@ -25,10 +19,25 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 
 ### Categoria dos Riscos
 
-* **Técnico:** Requisitos, Tecnologia, Confiabilidade, Usabilidade, Desempenho, Qualidade.
-* **Externo:** Políticas, Infraestrutura, Condições climáticas.
-* **Organizacional:** Dependências do projeto.
-* **Gerencial:** Planejamento, Controle.
+* **Técnico:** Requisitos, Tecnologia, Confiabilidade, Usabilidade, Desempenho,Qualidade.
+* **Externo:** Políticas, Infraestrutura, Condições climáticas, Mercado Consumidor, Ambiente Acadêmico.
+* **Organizacional:** Dependências do projeto, Recursos Humanos, Priorização de atividades.
+* **Gerencial:** Planejamento, Comunicação, Estimativa, Controle.
+
+### Identificar Riscos
+
+Para auxiliar no processo de identificação dos riscos, será utilizado a técnica SWOT. SWOT é um acrônimo dos termos ingleses ​ Strengths ​ (Forças),Weaknesses ​ (Fraquezas), ​ Opportunities ​ (Oportunidades) e ​ Threats ​ (Ameaças).Essa técnica examina o projeto do ponto de vista de suas forças e fraquezas,oportunidades e ameaças (SWOT), a fim de aumentar a abrangência dos riscos identificados, incluindo os riscos gerados internamente. A técnica começa com a identificação das forças e fraquezas da organização, enfatizando a organização do
+projeto, ou a área de negócio em geral. Em seguida, a análise SWOT identifica as oportunidades do projeto resultantes das forças da organização, assim como as ameaças decorrentes das fraquezas. Essa análise também examina o grau com que as forças da organização compensam as ameaças e as oportunidades que podem superar as fraquezas. (PMBOK, pág 326).
+
+Forças | Fraquezas | Oportunidades | Ameaças
+-------|---------- |---------------|------- |
+Integração da equipe | Falta de experiência da maioria da equipe com a documentação e a tecnologia | Possibilidade de evolução do WebApp após o término da disciplina | Mudanças no calendário acadêmico 
+| Comunicação do time | | | Redução de membros 
+| Vontade | | | Mudanças no escopo 
+| Bom conhecimento da equipe de gerência |  |  | Atraso nas entregas das atividades 
+|  |  |  | Dificuldade com as tecnologias 
+|  |  |  | Erros de estimativas e planejamento 
+|  |  |  | Falha de comunicação entre os membros da equipe
 
 ### Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
 
