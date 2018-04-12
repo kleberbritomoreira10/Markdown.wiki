@@ -130,7 +130,7 @@ R04 | Baixa | Muito alto | Média | Mitigar - Redefinir escopo e atividades entr
 R05 | Muita baixa | Muito alto | Baixa | Mitigar - Redefinir cronograma | Breno Mariz
 R06 | Baixa | Alto | Baixa | Prevenir - Realizar análises constantes do desempenho e das funcionalidades | Mateus de Morais
 R07 | Alta | Alto | Alta | Mitigar - Readaptar o cronograma e buscar feedback da atividade sempre que possível | Kleber Brito
-R08 | Moderada | Moderado | Média | Mitigar - Integrar e motivar a equipe, realocar as atividades e refazer planejamento | 
+R08 | Moderada | Moderado | Média | Mitigar - Integrar e motivar a equipe, realocar as atividades e refazer planejamento | André Bedran
 R09 | Moderada | Alto | Média | Mitigar - Pesquisar soluções em projetos anteriores e as presentes na literatura | Breno Mariz
 R10 | Muito Baixa | Alto | Muito Baixa | Prevenir - Definir ferramentas de comunicação e agendar dias e horários de reuniões presenciais | André Bedran
 R11 | Moderada | Muito Alto | Alta | Verificar as informações da API e estudar formas de extraí-la | Mateus de Morais
