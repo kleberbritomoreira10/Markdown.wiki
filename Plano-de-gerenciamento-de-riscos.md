@@ -113,7 +113,7 @@ Baixo entendimento do escopo do projeto | R12 | Gerencial | Integrantes produzir
 
 Causa | Risco | Categoria | Descrição | Impacto
 ----- | ----- | --------- | --------- | ------ |
-Motivação com o projeto | RP01 | Organizacional | Interesse da equipe evoluir o jogo | Continuidade do projeto
+Motivação com o projeto | RP01 | Organizacional | Interesse da equipe evoluir o projeto | Continuidade do projeto
 Usuários gostarem do WebApp | RP02 | Externo | Divulgação do produto na internet | Desenvolvimento de novas funcionalidades
 Alta produtividade da equipe | RP03 | Organizacional | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código
 
