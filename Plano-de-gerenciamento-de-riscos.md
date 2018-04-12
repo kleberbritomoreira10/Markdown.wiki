@@ -111,11 +111,11 @@ Baixo entendimento do escopo do projeto | R12 | Gerencial | Integrantes produzir
 
 **Riscos Positivos**
 
-Causa | Risco | Descrição | Impacto
----- | ---- | ---- | ----
-Motivação com o projeto | RP01 | Interesse da equipe evoluir o jogo | Continuidade do projeto
-Usuários gostarem do jogo | RP02 | Divulgação do produto em lojas onlines | Desenvolvimento de novas funcionalidades no jogo
-Alta produtividade da equipe | RP03 | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código
+Causa | Risco | Categoria | Descrição | Impacto
+----- | ----- | --------- | --------- | ------ |
+Motivação com o projeto | RP01 | Organizacional | Interesse da equipe evoluir o jogo | Continuidade do projeto
+Usuários gostarem do WebApp | RP02 | Externo | Divulgação do produto na internet | Desenvolvimento de novas funcionalidades
+Alta produtividade da equipe | RP03 | Organizacional | Entregas antes do previsto | Tempo extra para revisar artefatos, melhorar código
 
 ### Análise e respostas aos riscos
 
