@@ -41,7 +41,7 @@ Integração da equipe | Falta de experiência da maioria da equipe com a docume
 
 ### Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
 
-Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxiliam na confecção da matriz de probabilidade e impacto.
+Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxiliam na confecção da matriz de probabilidade x impacto.
 
 **Probabilidade**
 
@@ -65,6 +65,8 @@ Muito Alto | Impossibilita o prosseguimento do projeto | 5
 
 **Matriz de Probabilidade e Impacto**
 
+É uma rede para o mapeamento de probabilidade de ocorrência de cada risco e o seu impacto nos objetivos do projeto caso tal risco ocorra.
+
 P \ I | Muito Baixo | Baixo | Moderado | Alto | Muito Alto
 -------|-----|-----|-----|-----|-----|
 Muito Baixa | 1 | 2 | 3 | 4 | 5
@@ -75,15 +77,20 @@ Muito Alta | 5 | 10 | 15 | 20 | 25
 
 **Prioridade**
 
-Com base na matriz apresentada é possível determina o nível de prioridade de cada risco como consequência dos intervalos definidos.
+Com base na matriz apresentada é possível determinar o nível de prioridade de cada risco como consequência dos intervalos definidos. ​ Com base nessa matriz o time definiu como categorizar por prioridade.
 
 Prioridade | intervalo
 -------|-----
-Baixa | 1 - 5
-Média | 6 - 15
-Alta | 16 - 25
+Muito Baixa | 1 -> 5
+Baixa | 6 -> 10
+Média | 11 -> 15
+Alta | 16 -> 20
+Muito Alta | 21 -> 25 
 
-## Riscos do trabalho 1
+## Riscos
+
+Os riscos podem ser caracterizados em dois tipos: positivos, quando os riscos representam oportunidades que devem ser aproveitadas quando identificadas, e negativos, quando podem ser prejudiciais para o desenvolvimento
+do projeto. A seguir irá ser listados os riscos identificados, informações referentes ao mesmo e ações a serem tomadas caso o risco ocorra.
 
 **Riscos Negativos**
 
