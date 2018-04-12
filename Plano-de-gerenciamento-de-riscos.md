@@ -1,7 +1,7 @@
 ## Introdução
 
 O Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos,que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como serão mantidos os riscos, para em sequência, identificá-los e propor ações contra, ou a favor. Os objetivos do gerenciamento dos riscos do projeto são aumentar a probabilidade e o impacto dos
-eventos positivos e reduzir a probabilidade e o impacto dos eventos negativos no projeto.
+eventos positivos e reduzir a probabilidade e o impacto dos eventos negativos no projeto.[1]
 
 ### Processo de Gerenciamento dos Riscos
 
@@ -27,7 +27,7 @@ O processo de gerenciamento de riscos dá a visão do que será realizado com re
 ### Identificar Riscos
 
 Para auxiliar no processo de identificação dos riscos, será utilizado a técnica SWOT. SWOT é um acrônimo dos termos ingleses ​ Strengths ​ (Forças),Weaknesses ​ (Fraquezas), ​ Opportunities ​ (Oportunidades) e ​ Threats ​ (Ameaças).Essa técnica examina o projeto do ponto de vista de suas forças e fraquezas,oportunidades e ameaças (SWOT), a fim de aumentar a abrangência dos riscos identificados, incluindo os riscos gerados internamente. A técnica começa com a identificação das forças e fraquezas da organização, enfatizando a organização do
-projeto, ou a área de negócio em geral. Em seguida, a análise SWOT identifica as oportunidades do projeto resultantes das forças da organização, assim como as ameaças decorrentes das fraquezas. Essa análise também examina o grau com que as forças da organização compensam as ameaças e as oportunidades que podem superar as fraquezas. (PMBOK, pág 326).
+projeto, ou a área de negócio em geral. Em seguida, a análise SWOT identifica as oportunidades do projeto resultantes das forças da organização, assim como as ameaças decorrentes das fraquezas. Essa análise também examina o grau com que as forças da organização compensam as ameaças e as oportunidades que podem superar as fraquezas.[1]
 
 Forças | Fraquezas | Oportunidades | Ameaças
 -------|---------- |---------------|------- |
@@ -39,7 +39,7 @@ Integração da equipe | Falta de experiência da maioria da equipe com a docume
 |  |  |  | Erros de estimativas e planejamento 
 |  |  |  | Falha de comunicação entre os membros da equipe
 
-### Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade e Impacto
+### Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade x Impacto
 
 Para que seja possível qualificar os riscos é necessário definir critérios de probabilidade e impacto em diferentes níveis. Os pesos estipulados em cada um auxiliam na confecção da matriz de probabilidade x impacto.
 
@@ -63,7 +63,7 @@ Moderado | Notável ao projeto, mas sem grandes consequências | 3
 Alto | Dificulta o desenvolvimento do projeto | 4
 Muito Alto | Impossibilita o prosseguimento do projeto | 5
 
-**Matriz de Probabilidade e Impacto**
+**Matriz de Probabilidade x Impacto**
 
 É uma rede para o mapeamento de probabilidade de ocorrência de cada risco e o seu impacto nos objetivos do projeto caso tal risco ocorra.
 
@@ -77,7 +77,7 @@ Muito Alta | 5 | 10 | 15 | 20 | 25
 
 **Prioridade**
 
-Com base na matriz apresentada é possível determinar o nível de prioridade de cada risco como consequência dos intervalos definidos. ​ Com base nessa matriz o time definiu como categorizar por prioridade.
+Com base na matriz apresentada é possível determinar o nível de prioridade de cada risco como consequência dos intervalos definidos. ​Com base nessa matriz o time definiu como categorizar por prioridade.
 
 Prioridade | intervalo
 -------|-----
@@ -90,7 +90,7 @@ Muito Alta | 21 -> 25
 ## Riscos
 
 Os riscos podem ser caracterizados em dois tipos: positivos, quando os riscos representam oportunidades que devem ser aproveitadas quando identificadas, e negativos, quando podem ser prejudiciais para o desenvolvimento
-do projeto. A seguir irá ser listados os riscos identificados, informações referentes ao mesmo e ações a serem tomadas caso o risco ocorra.
+do projeto. A seguir irá ser listados os riscos identificados, informações referentes ao mesmo e ações a serem tomadas caso o risco ocorra. [1]
 
 **Riscos Negativos**
 
