@@ -133,7 +133,7 @@ R07 | Alta | Alto | Alta | Mitigar - Readaptar o cronograma e buscar feedback da
 R08 | Moderada | Moderado | Média | Mitigar - Integrar e motivar a equipe, realocar as atividades e refazer planejamento | André Bedran
 R09 | Moderada | Alto | Média | Mitigar - Pesquisar soluções em projetos anteriores e as presentes na literatura | Breno Mariz
 R10 | Muito Baixa | Alto | Muito Baixa | Prevenir - Definir ferramentas de comunicação e agendar dias e horários de reuniões presenciais | André Bedran
-R11 | Moderada | Muito Alto | Alta | Verificar as informações da API e estudar formas de extraí-la | Mateus de Morais
+R11 | Moderada | Muito Alto | Alta | Prevenir - Verificar as informações da API e estudar formas de extraí-la | Mateus de Morais
 R12 | Moderada | Alto | Média | Prevenir - Comunicação constante entre os membros para manter o alinhamento da equipe | Kleber Brito
 
 **Riscos Positivos**
