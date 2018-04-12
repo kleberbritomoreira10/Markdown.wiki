@@ -121,29 +121,30 @@ Alta produtividade da equipe | RP03 | Organizacional | Entregas antes do previst
 
 **Riscos Negativos**
 
-Risco | Probab. | Impacto | Prior. | Ação
----- | ---- | ---- | ---- | -----
-R01 | Moderada |  Alto | Média | Prevenir - Realizar treinamentos
-R02 | Alta | Alto | Média | Mitigar - Fixar dia de reunião
-R03 | Moderada | Moderado | Média | Mitigar - Refazer planejamento
-R04 | Baixa | Muito alto | Média | Mitigar - Redefinir escopo e atividades entre os membros
-R05 | Muita baixa | Muito alto | Baixa | Mitigar - Redefinir cronograma
+Risco | Probab. | Impacto | Prior. | Ação | Responsável
+----- | ------- | ------- | ------ | ---- | ---------- |
+R01 | Moderada | Alto | Média | Prevenir - Realizar treinamentos | Mateus de Morais
+R02 | Moderada | Alto | Média | Mitigar - Fixar dia de reunião | André Bedran
+R03 | Moderada | Moderado | Média | Mitigar - Refazer planejamento | Breno Mariz
+R04 | Baixa | Muito alto | Média | Mitigar - Redefinir escopo e atividades entre os membros | Kleber Brito
+R05 | Muita baixa | Muito alto | Baixa | Mitigar - Redefinir cronograma | Breno Mariz
+R06 | Baixa | Alto | Baixa | Prevenir - Realizar análises constantes do desempenho e das funcionalidades | Mateus de Morais
+R07 | Alta | Alto | Alta | Mitigar - Readaptar o cronograma e buscar feedback da atividade sempre que possível | Kleber Brito
+R08 | Moderada | Moderado | Média | Mitigar - Integrar e motivar a equipe, realocar as atividades e refazer planejamento | 
+R09 | Moderada | Alto | Média | Mitigar - Pesquisar soluções em projetos anteriores e as presentes na literatura | Breno Mariz
+R10 | Muito Baixa | Alto | Muito Baixa | Prevenir - Definir ferramentas de comunicação e agendar dias e horários de reuniões presenciais | André Bedran
+R11 | Moderada | Muito Alto | Alta | Verificar as informações da API e estudar formas de extraí-la | Mateus de Morais
+R12 | Moderada | Alto | Média | Prevenir - Comunicação constante entre os membros para manter o alinhamento da equipe | Kleber Brito
 
 **Riscos Positivos**
 
 Risco | Probab. | Impacto | Prior. | Ação
 ---- | ---- | ---- | ---- | -----
-RP01 | Moderada |  Muito Alto | Alta | Continuar sempre motivados com o desenvolvimento do projeto
-RP02 | baixa | Alto | baixa | Verificar onde melhor investir no jogo
-RP03 | Baixa | Alto | Média | Continuar comprometimento com os entregáveis do projeto
+RP01 | Moderada |  Muito Alto | Alta | Explorar - Continuar sempre motivando com o desenvolvimento do projeto
+RP02 | Baixa | Alto | Baixa | Melhorar - Verificar onde melhor investir no jogo
+RP03 | Baixa | Alto | Média | Explorar - Continuar comprometido com os entregáveis do projeto
 
-## Riscos do trabalho 2
+## Referências Bibliográficas
 
-**Riscos Negativos**
-
-Causa | Descrição | Probabilidade | Impacto | Ação
----- | ---- | ---- | ---- | ----
-Escopo mal definido | Mudança no escopo | Moderada | Moderado | Mitigar - Refazer planejamento
-Integrantes com grades horárias muito divergentes | Incompatibilidade de horários | Alta | Alto | Mitigar - Fixar dia de reunião
-Desmotivação dos integrantes | Membros desistirem da disciplina | Alta | Muito alto | Mitigar - Redefinir escopo e atividades entre os membros
-
+[1] PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a.
+ed. - EUA: Project Management Institute, 2013.
