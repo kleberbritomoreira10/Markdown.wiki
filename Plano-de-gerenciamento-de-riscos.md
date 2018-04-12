@@ -94,13 +94,20 @@ do projeto. A seguir irá ser listados os riscos identificados, informações re
 
 **Riscos Negativos**
 
-Causa | Risco | Descrição | Impacto
----- | ---- | ---- | ----
-Inexperiência da equipe | R01 | Dificuldades com a tecnologia de desenvolvimento | Produtividade baixa e atraso nas entregas
-Integrantes com grades horárias muito divergentes | R02 | Incompatibilidade de horários | Dificuldade em organizar reuniões
-Escopo mal definido | R03 | Mudança no escopo | Replanejamento das atividades
-Desmotivação dos integrantes | R04 | Membros desistirem da disciplina | Sobrecarga de trabalho
-Professores e/ou técnicos insatisfeitos | R05 | Greve na Universidade | Mudança no planejamento e interrupção do projeto
+Causa | Risco | Categoria | Descrição | Impacto
+----- | ----- | --------- | --------- | ------ | 
+Inexperiência da equipe | R01 | Técnico | Dificuldades com a tecnologia de desenvolvimento | Produtividade baixa e atraso nas entregas
+Integrantes com grades horárias muito divergentes | R02 | Organizacional |Incompatibilidade de horários | Dificuldade em organizar reuniões
+Escopo mal definido | R03 | Gerencial | Escopo mal especificado, solicitação dos envolvidos | Replanejamento das atividades, atualização de artefatos e adaptação no cronograma
+Desmotivação dos integrantes | R04 | Organizacional | Membros desistirem da disciplina | Sobrecarga de trabalho
+Professores e/ou técnicos insatisfeitos | R05 | Externo | Greve na Universidade ou imprevistos externos | Mudança no planejamento e interrupção do projeto
+Produto possuir um desempenho ruim | R06 | Técnico | Falta de experiência da equipe com as tecnologias utilizadas | Pouca aceitação dos usuários
+Atraso nas entregas das atividades | R07 | Gerencial | Planejamento incorreto, falta de experiência, comunicação e/ou motivação da equipe | Atraso no planejamento |
+Redução de membros | R08 | Organizacional | Integrante trancar a disciplina | Sobrecarga de trabalho aos demais membros |
+Erros de Estimativa e Planejamento | R09 | Gerencial | Inexperiência nas atividades de estimativa e planejamento | Membros sub/sobrecarregados, custo muito alto ou muito baixo |
+Falhas de comunicação na equipe | R10 | Gerencial | Falta de organização da equipe | Retrabalho, execução de tarefas incorretamente, sobrecarga em membros específicos |
+Obtenção dos dados da API da Câmara dos Deputados | R11 | Técnico | Não conseguir de maneira fidedigna os dados relacionados aos deputados e aos projetos de lei | Desenvolvimento de praticamente todas as funcionalidades do WebApp |
+Baixo entendimento do escopo do projeto | R12 | Gerencial | Integrantes produzirem o que não era esperado | Desenvolvimento do produto incorreto |
 
 **Riscos Positivos**
 
@@ -140,14 +147,3 @@ Escopo mal definido | Mudança no escopo | Moderada | Moderado | Mitigar - Refaz
 Integrantes com grades horárias muito divergentes | Incompatibilidade de horários | Alta | Alto | Mitigar - Fixar dia de reunião
 Desmotivação dos integrantes | Membros desistirem da disciplina | Alta | Muito alto | Mitigar - Redefinir escopo e atividades entre os membros
 
-## _Status_ dos Riscos
-
-**Superados**
-
-* O escopo foi estabelecido, e validado, logo no início do trabalho para que mudanças fossem evitadas.
-
-* As reuniões foram estabelecidas em dias fixos e realizadas de forma semanal, para que o risco de incompatibilidade de horários fosse mitigado.
-
-**Não superados**
-
-* Especialmente após a realização da segunda prova, alguns integrantes do grupo se mostraram mais preocupados com outras disciplinas do que com Desenho, tendo em vista a elevada possibilidade de reprovação. Entretanto, na maioria dos casos, esse quadro foi revertido.
