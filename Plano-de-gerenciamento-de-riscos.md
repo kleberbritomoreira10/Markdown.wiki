@@ -5,7 +5,7 @@ eventos positivos e reduzir a probabilidade e o impacto dos eventos negativos no
 
 ### Processo de Gerenciamento dos Riscos
 
-O processo de gerenciamento de riscos dá a visão do que será realizado com relação aos riscos.
+O processo de gerenciamento de riscos dá a visão do que será realizado com relação aos riscos. Esse processo se dá de maneira sequencial, conforme as atividades descritas a seguir:
 
 * **Identificar Riscos:** Consiste em elencar os riscos que podem afetar o desenvolver do projeto. Além de listá-los procura-se entender algumas de suas características para que sejam analisadas posteriormente.
 
