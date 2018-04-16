@@ -43,7 +43,7 @@ Integração da equipe | Falta de experiência da maioria da equipe com a docume
 Comunicação do time | | | Redução de membros 
 Vontade |  |  | Mudanças no escopo 
 Bom conhecimento da equipe de gerência |  |  | Atraso nas entregas das atividades -
-A | B | C | Dificuldade com as tecnologias 
+&nbsp; | &nbsp; | &nbsp; | Dificuldade com as tecnologias 
 A | B | C | Erros de estimativas e planejamento 
 A | B | C | Falha de comunicação entre os membros da equipe
 
