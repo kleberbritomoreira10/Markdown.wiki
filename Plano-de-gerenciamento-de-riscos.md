@@ -1,3 +1,11 @@
+---
+layout: default
+title: Plano de Gerenciamento de Riscos
+category: EPS
+---
+
+# Plano de Gerenciamento de Riscos
+
 ## Introdução
 
 O Plano de Gerenciamento de Riscos descreve como as atividades de gerenciamento dos riscos serão estruturadas e executadas. Isso porque, em um projeto existem diversos riscos, podendo ser tanto riscos negativos quanto positivos,que afetam diretamente escopo, cronograma, custo e qualidade. Assim sendo, este documento tem como objetivo de definir como serão mantidos os riscos, para em sequência, identificá-los e propor ações contra, ou a favor. Os objetivos do gerenciamento dos riscos do projeto são aumentar a probabilidade e o impacto dos
@@ -144,7 +152,9 @@ RP01 | Moderada |  Muito Alto | Alta | Explorar - Continuar sempre motivando com
 RP02 | Baixa | Alto | Baixa | Melhorar - Verificar onde melhor investir no jogo
 RP03 | Baixa | Alto | Média | Explorar - Continuar comprometido com os entregáveis do projeto
 
-## Referências Bibliográficas
+### Referências Bibliográficas:
 
 [1] PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a.
 ed. - EUA: Project Management Institute, 2013.
+
+[Voltar](./../)
