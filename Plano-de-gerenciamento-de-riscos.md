@@ -40,12 +40,12 @@ projeto, ou a área de negócio em geral. Em seguida, a análise SWOT identifica
 Forças | Fraquezas | Oportunidades | Ameaças
 -------|---------- |---------------|------- |
 Integração da equipe | Falta de experiência da maioria da equipe com a documentação e a tecnologia | Possibilidade de evolução do WebApp após o término da disciplina | Mudanças no calendário acadêmico 
-| Comunicação do time | | | Redução de membros 
-| Vontade | | | Mudanças no escopo 
-| Bom conhecimento da equipe de gerência |  |  | Atraso nas entregas das atividades 
-|  |  |  | Dificuldade com as tecnologias 
-|  |  |  | Erros de estimativas e planejamento 
-|  |  |  | Falha de comunicação entre os membros da equipe
+Comunicação do time | | | Redução de membros 
+Vontade | | | Mudanças no escopo 
+Bom conhecimento da equipe de gerência |  |  | Atraso nas entregas das atividades 
+ |  |  | Dificuldade com as tecnologias 
+ |  |  | Erros de estimativas e planejamento 
+ |  |  | Falha de comunicação entre os membros da equipe
 
 ### Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade x Impacto
 
