@@ -6,7 +6,7 @@ category: EPS
 
 # Termo de Abertura do Projeto (TAP)
 
-1. [Justificativa do projeto](#1---justificativa-do-projeto)
+1. [Prazo de Entrega](#1---Prazo-de-Entrega)
 
 ## 1. Justificativa do projeto:
 
