@@ -43,9 +43,9 @@ Integração da equipe | Falta de experiência da maioria da equipe com a docume
 Comunicação do time | | | Redução de membros 
 Vontade |  |  | Mudanças no escopo 
 Bom conhecimento da equipe de gerência |  |  | Atraso nas entregas das atividades -
-- | - | - | Dificuldade com as tecnologias 
-- | - | - | Erros de estimativas e planejamento 
-- | - | - | Falha de comunicação entre os membros da equipe
+A | B | C | Dificuldade com as tecnologias 
+A | B | C | Erros de estimativas e planejamento 
+A | B | C | Falha de comunicação entre os membros da equipe
 
 ### Definições de Probabilidade, Impacto dos Riscos e Matriz de Probabilidade x Impacto
 
