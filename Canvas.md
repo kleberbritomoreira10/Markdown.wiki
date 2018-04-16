@@ -1,8 +1,4 @@
----
-layout: default
-title: Canvas
-category: EPS
----
+
 
 # Canvas
 
@@ -11,4 +7,3 @@ category: EPS
 
 
 
-[Voltar](./../)
