@@ -182,6 +182,7 @@ Arrumar informações com abstract muito grande na página de meus votos, pois o
 
 ![Meus-Votos](images/meus-votos.png)  
 [Clique aqui para ampliar](images/meus-votos.png)
+
 Deixar claro em seu voto, se o usuário votou em sim/não ou se absteve
 
 ![Seguir Deputado](images/seguir-deputado.png)  
