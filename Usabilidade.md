@@ -200,5 +200,4 @@ Trocar o nome dê a sua opinião (para algo como Votar nos Projetos de Lei), poi
 
 Informações referentes a meus votos está disponível para ser acessada na página de Dê sua opinião, ficando assim um pouco ocultas do usuário e demandando um pouco de tempo de busca do mesmo para localiza-la quando solicitado.
 
-
 [Voltar](./../)
