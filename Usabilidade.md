@@ -68,46 +68,70 @@ Caso mais de um usuário tiver problema na realização de alguma tarefa, esse f
 ## Resultados
 Os usuários tiveram muita dificuldade em utilizar o sistema, tinham poucas informações na página inicial e eles não sabiam exatamente do que se tratava, o que eles teriam que fazer, se era necessário criar uma conta e logar-se ou não, conforme pode-se observar na imagem a seguir: 
 
+![Pagina Inicial](images/pagina_inicial.png)  
+[Clique aqui para ampliar](images/pagina_inicial.png)
+
+Na página de cadastro, os usuários tiveram dificuldade em se cadastrar, devido aos critérios de validação de senha serem complicados e pouco comuns.
+
 ![Cadastro](images/cadastro.png)  
 [Clique aqui para ampliar](images/cadastro.png)  
 
-![Criar Cadastro](images/criar-cadastro.png)  
-[Clique aqui para ampliar](images/criar-cadastro.png)
-
-![Data de Nascimento](images/data-de-nascimento.png)  
-[Clique aqui para ampliar](images/data-de-nascimento.png)
-
-![Dias explicitos](images/dias-explicitos.png)  
-[Clique aqui para ampliar](images/dias-explicitos.png)
-
-![Editar](images/editar.png)  
-[Clique aqui para ampliar](images/editar.png)
-
-![Fora da Caixa](images/fora-da-caixa.png)  
-[Clique aqui para ampliar](images/fora-da-caixa.png)
-
-![Login](images/Login.png)  
-[Clique aqui para ampliar](images/Login.png)
-
-![Meus Votos](images/meus_votos.png)  
-[Clique aqui para ampliar](images/meus_votos.png)
-
-![Meus-Votos](images/meus-votos.png)  
-[Clique aqui para ampliar](images/meus-votos.png)
-
-![Pagina Inicial](images/pagina_inicial.png)  
-[Clique aqui para ampliar](images/pagina_inicial.png)
+Após realizar o cadastro e efetuar login, não ficou claro para o usuário que isso que apareceu na tela principal se tratava dos projetos de leis, muito menos qual foi o critério escolhido para eles estarem lá.
 
 ![Pagina Inicial Logado](images/pagina_inicial_logado.png)  
 [Clique aqui para ampliar](images/pagina_inicial_logado.png)
 
+Em meus votos não ficou claro para o usuário qual foi o voto dele (sim, não ou absteve-se) em um determinado projeto de lei.
+
+![Meus Votos](images/meus_votos.png)  
+[Clique aqui para ampliar](images/meus_votos.png)
+
+Já em Dê sua opinião, não ficou completamente explicito do que se tratava cada botão de votação da proposição
+
 ![Proposicao](images/proposicao.png)  
 [Clique aqui para ampliar](images/proposicao.png)
 
+
+
+![Login](images/Login.png)  
+[Clique aqui para ampliar](images/Login.png)
+Ao terminar de realizar o cadastro, ser redirecionado para a página de login, com um indicativo de que ele deve realizar o login para poder ter acesso as funções especiais do sistema
+
+![Criar Cadastro](images/criar-cadastro.png)  
+[Clique aqui para ampliar](images/criar-cadastro.png)
+Em Crie já a sua conta e comece a votar!, ter um link para o usuário clicar e ir diretamente para a página onde ele irá criar uma conta
+
+![Data de Nascimento](images/data-de-nascimento.png)  
+[Clique aqui para ampliar](images/data-de-nascimento.png)
+Alterar data de nascimento para o formato brasileiro: dd/mm/yyyy
+
+![Dias explicitos](images/dias-explicitos.png)  
+[Clique aqui para ampliar](images/dias-explicitos.png)
+Deixar explicito o que significa esse valor (2 dias atrás)
+
+![Editar](images/editar.png)  
+[Clique aqui para ampliar](images/editar.png)
+Informações do lado direito da página editar meus dados, não está atualizando corretamente.
+
+![Fora da Caixa](images/fora-da-caixa.png)  
+[Clique aqui para ampliar](images/fora-da-caixa.png)
+Arrumar informações com abstract muito grande na página de meus votos, pois o texto está ficando completamente desajustado em relação a página
+
+![Meus-Votos](images/meus-votos.png)  
+[Clique aqui para ampliar](images/meus-votos.png)
+Deixar claro em seu voto, se o usuário votou em sim/não ou se absteve
+
 ![Seguir Deputado](images/seguir-deputado.png)  
 [Clique aqui para ampliar](images/seguir-deputado.png)
+Deixar com maior clareza quais benefícios/funcionalidades o usuário terá ao clicar na opção seguir deputado.
 
 ![Votar](images/votar.png)  
 [Clique aqui para ampliar](images/votar.png)
+Trocar o nome dê a sua opinião (para algo como Votar nos Projetos de Lei), pois não está completamente explicito para o usuário que é lá onde ele deve clicar para votar nos PLs
+
+![Dias explicitos](images/dias-explicitos.png)  
+[Clique aqui para ampliar](images/dias-explicitos.png)
+Informações referentes a meus votos está disponível para ser acessada na página de Dê sua opinião, ficando assim um pouco ocultas do usuário e demandando um pouco de tempo de busca do mesmo para localiza-la quando solicitado.
+
 
 [Voltar](./../)
