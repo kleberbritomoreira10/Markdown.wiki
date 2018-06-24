@@ -16,7 +16,7 @@ Tendo tais motivações em mente a equipe trabalha com o ideal de disponibilizar
 A página inicial da aplicação, contém a quantidade de projetos de lei votado pelo parlamentares de 2015 até atualmente, exibindo assim na parte esquerda os últimos projetos de lei votado, com a quantidade de dias referentes a essa última atualização. Na parte direita contem um ranking exibindo os 3 parlamentares mais ativos em relação a quantidade de votos de 2015 até os dias atuais.
 
 ## Todos os Deputados
-![Deputado](https://imgur.com/YbFnYfT)
+[Deputado](https://imgur.com/YbFnYfT)
 
 [Clique aqui para ampliar](https://i.imgur.com/YbFnYfT.png)
 
